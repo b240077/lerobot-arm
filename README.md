@@ -1,6 +1,8 @@
-# LeRobot SO-ARM101: files and manual
+# LEROBOT MANUAL
 
-![The follower arm sorting coloured cubes](cover.jpg)
+SO-ARM101 robot arms: install file and user manual
+
+![Follower arm and leader arm](cover.jpg)
 
 ## Download
 
@@ -35,4 +37,4 @@ Read part 2 of the manual before you switch on the 12V. In an emergency switch o
 
 ## Credits
 
-Not an official project of Hiwonder or Hugging Face. The installer downloads [LeRobot](https://github.com/huggingface/lerobot) (Apache-2.0). The install file contains [LeLab](https://github.com/huggingface/leLab) (Apache-2.0, licence inside).
+Not an official project of Hiwonder or Hugging Face. The installer downloads [LeRobot](https://github.com/huggingface/lerobot) (Apache-2.0). The photos and the 3D model in the manuals come from [SO-ARM100 by TheRobotStudio](https://github.com/TheRobotStudio/SO-ARM100) (Apache-2.0, cropped, coloured, posed and labelled, see `SO-ARM100_LICENSE.txt`). The install file contains [LeLab](https://github.com/huggingface/leLab) (Apache-2.0, licence inside).
