@@ -23,9 +23,8 @@ On a phone you can read the manuals. The install file is only for a laptop with 
 | 2. Repeat | The follower repeats a recorded pick and place |
 | 3. Colours | You type red, green or blue, the camera finds the cube and the arm sorts it |
 | 4. Drive | You steer with the keyboard, a game controller or a phone |
-| 5. LeLab | The official LeRobot window with buttons |
 
-Phases 1 to 3 are tested on the arms. Phase 4 is tested only in practice mode, and Phase 5 not yet on the arms.
+Phases 1 to 3 are tested on the arms. Phase 4 is tested only in practice mode.
 
 ## Only for this pair of arms
 
@@ -37,4 +36,4 @@ Read part 2 of the manual before you switch on the 12V. In an emergency switch o
 
 ## Credits
 
-Not an official project of Hiwonder or Hugging Face. The installer downloads [LeRobot](https://github.com/huggingface/lerobot) (Apache-2.0). The photos and the 3D model in the manuals come from [SO-ARM100 by TheRobotStudio](https://github.com/TheRobotStudio/SO-ARM100) (Apache-2.0, cropped, coloured, posed and labelled, see `SO-ARM100_LICENSE.txt`). The install file contains [LeLab](https://github.com/huggingface/leLab) (Apache-2.0, licence inside).
+Not an official project of Hiwonder or Hugging Face. The installer downloads [LeRobot](https://github.com/huggingface/lerobot) (Apache-2.0). The photos and the 3D model in the manuals come from [SO-ARM100 by TheRobotStudio](https://github.com/TheRobotStudio/SO-ARM100) (Apache-2.0, cropped, coloured, posed and labelled, see `SO-ARM100_LICENSE.txt`). The install file also contains [LeLab](https://github.com/huggingface/leLab) (optional, not needed for the 4 phases; Apache-2.0, licence inside).
