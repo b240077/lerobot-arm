@@ -24,7 +24,7 @@ On a phone you can read the manuals. The install file is only for a laptop with 
 | 3. Colours | You type red, green or blue, the camera finds the cube and the arm sorts it |
 | 4. Drive | You steer with the keyboard, a game controller or a phone |
 
-Phases 1 to 3 are tested on the arms. Phase 4 is tested only in practice mode.
+All 4 phases are tested on the arms.
 
 ## Only for this pair of arms
 
